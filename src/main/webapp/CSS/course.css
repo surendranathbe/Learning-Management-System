@@ -1,0 +1,113 @@
+@charset "UTF-8";
+
+/* index page course deatils css code */
+
+.course-info {
+    background-color: #fff;
+    padding: 50px 10%;
+    font-family: Arial, sans-serif;
+    border: 2px solid #dc3545;   
+    border-radius: 10px;         
+    margin: 20px;                
+    box-shadow: 0 0 10px rgba(0,0,0,0.08);
+}
+
+
+h2 {
+    text-align: center;
+    color: #dc3545;
+    margin-bottom: 40px;
+    font-size: 28px;
+}
+
+/* Layout for image + text */
+.info-content {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+/* Course image */
+.info-content img {
+    width: 45%;
+    min-width: 300px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Text block */
+.info-text {
+    width: 45%;
+    min-width: 300px;
+}
+
+.course-info p {
+    font-size: 16px;
+    color: #444;
+    line-height: 1.8;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+.course-info h3 {
+    color: #dc3545;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* List styling */
+.course-info ul {
+    list-style: none;
+    margin: 10px 0 20px 0;
+    padding: 0;
+}
+
+.course-info ul li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #333;
+}
+
+.course-info ul li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #dc3545;
+    font-weight: bold;
+}
+
+/* Button styling */
+.btn {
+    display: inline-block;
+    padding: 10px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.enroll {
+    background-color: #28a745;
+    color: #fff;
+}
+
+.enroll:hover {
+    background-color: #218838;
+}
+
+/* Responsive for mobile */
+@media (max-width: 768px) {
+    .info-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .info-content img,
+    .info-text {
+        width: 100%;
+    }
+}

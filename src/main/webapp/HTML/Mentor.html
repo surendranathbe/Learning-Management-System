@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<title>Mentor Page</title>
+
+<style>
+    body {
+        background-color: #f8f9fa;
+    }
+
+    .section-title {
+        text-align: center;
+        margin-top: 30px;
+        margin-bottom: 30px;
+        font-weight: bold;
+    }
+
+    .card {
+        border-radius: 12px;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: scale(1.03);
+        box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
+    }
+</style>
+
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">LMS Portal</a>
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="../index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="./mentor-pagecomponents/Addcourse.html">Add Course</a>
+                    </li>
+                    <li class="nav-item">
+                       <a class="nav-link active" href="./mentor-pagecomponents/Addingmaterial.html">Add material</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="./mentor-pagecomponents/Addingtask.html">Add Task</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="./mentor-pagecomponents/Bookedcourse.html">Booked Course</a>
+                    </li>
+                    
+
+                    <!-- ✅ Email Display -->
+                    <li class="nav-item">
+                        <a id="mentorEmail" class="nav-link text-warning"></a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <h2 class="section-title">Mentor Dashboard</h2>
+
+    <div class="container">
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h4>Create & Manage Courses</h4>
+                    <p>Mentor can create courses, update details, pricing, syllabus and publish for students.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h4>Add Lessons / Modules</h4>
+                    <p>Mentor uploads course content like videos, slides, PDF notes, and reference links.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h4>Assign Tasks / Assignments</h4>
+                    <p>Mentor creates assignments with instructions, examples, and submission deadlines.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h4>View Enrolled Students</h4>
+                    <p>Mentor checks student list, payment confirmation, and personal contact details.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h4>Student Performance</h4>
+                    <p>Mentor can add marks, grade students, and track learning progress easily.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <h4>Upload Study Materials</h4>
+                    <p>Mentor uploads PDFs, PPTs, sample code, question banks, and mini projects.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white p-4 mt-5">
+        <div class="container">
+            <div class="row">
+
+                <div class="col-md-6 d-flex flex-column justify-content-center">
+                    <h5>LMS Portal</h5>
+                    <p class="mb-1">📧 Email: abc@gmail.com</p>
+                    <p class="mb-1">📞 Mobile: +91 123456789</p>
+                    <p class="mb-1">📍 Location: Hyderabad, Telangana</p>
+                </div>
+
+                <div class="col-md-6 d-flex justify-content-center">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.475627502734!2d78.47444197475335!3d17.38504410618198!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb975e38d19163%3A0xf3e094d53295d85b!2sHyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1698400000000"
+                        width="100%" height="200" style="border: 0; border-radius: 10px;"
+                        allowfullscreen="" loading="lazy"></iframe>
+                </div>
+
+            </div>
+
+            <p class="text-center mt-3 mb-0">&copy; 2025 LMS Portal. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- ✅ Read email from URL -->
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        const email = params.get("email");
+
+        if (email) {
+            document.getElementById("mentorEmail").textContent = "Welcome, " + email;
+        }
+    </script>
+
+</body>
+</html>

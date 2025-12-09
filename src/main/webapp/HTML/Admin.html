@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<link
+	href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+	rel="stylesheet">
+<title>Admin Dashboard</title>
+</head>
+<body>
+	<nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+		<div class="container">
+			<a class="navbar-brand" href="../index.html">LMS Portal</a>
+			<button class="navbar-toggler" type="button"
+				data-bs-toggle="collapse" data-bs-target="#navbarNav">
+				<span class="navbar-toggler-icon"></span>
+			</button>
+
+			<div class="collapse navbar-collapse" id="navbarNav">
+				<ul class="navbar-nav ms-auto">
+
+					<li class="nav-item"><a class="nav-link active"
+						href="../index.html">Home</a></li>
+
+					<!-- Admin email placeholder -->
+					<li class="nav-item">
+						<a id="adminEmail" class="nav-link text-warning"></a>
+					</li>
+
+				</ul>
+			</div>
+		</div>
+	</nav>
+
+	<div class="container mt-4">
+		<h2 class="text-center mb-4 fw-bold">Admin Dashboard Panel</h2>
+
+		<!-- Bootstrap Grid -->
+		<div class="row g-4">
+
+			<!-- Registered Users -->
+			<div class="col-md-4">
+				<div class="card shadow border-success">
+					<div class="card-body text-center">
+						<h4 class="card-title text-success">Registered Users</h4>
+						<p class="card-text">View all signup user details</p>
+						<a href="./admin-pagecomponents/ViewUsers.jsp" class="btn btn-success">Open</a>
+					</div>
+				</div>
+			</div>
+
+			<!-- Course Registrations -->
+			<div class="col-md-4">
+				<div class="card shadow border-primary">
+					<div class="card-body text-center">
+						<h4 class="card-title text-primary">Course Registrations</h4>
+						<p class="card-text">View all enrolled courses</p>
+						<a href="./admin-pagecomponents/ViewCourses.jsp" class="btn btn-primary">Open</a>
+					</div>
+				</div>
+			</div>
+
+			<!-- Mentors -->
+			<div class="col-md-4">
+				<div class="card shadow border-warning">
+					<div class="card-body text-center">
+						<h4 class="card-title text-warning">Mentors</h4>
+						<p class="card-text">View all mentor details</p>
+						<a href="./admin-pagecomponents/ViewMentor.jsp" class="btn btn-warning text-white">Open</a>
+					</div>
+				</div>
+			</div>
+
+			
+
+	<footer class="bg-dark text-white p-4 mt-5">
+		<div class="container">
+			<div class="row">
+
+				<div class="col-md-6 d-flex flex-column justify-content-center">
+					<h5>LMS Portal</h5>
+					<p class="mb-1">📧 Email: abc@gmail.com</p>
+					<p class="mb-1">📞 Mobile: +91 123456789</p>
+					<p class="mb-1">📍 Location: Hyderabad, Telangana</p>
+				</div>
+
+				<div class="col-md-6 d-flex justify-content-center">
+					<iframe
+						src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3806.475627502734!2d78.47444197475335!3d17.38504410618198!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb975e38d19163%3A0xf3e094d53295d85b!2sHyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1698400000000"
+						width="100%" height="200" style="border: 0; border-radius: 10px;"
+						allowfullscreen="" loading="lazy"></iframe>
+				</div>
+
+			</div>
+
+			<p class="text-center mt-3 mb-0">&copy; 2025 LMS Portal. All
+				Rights Reserved.</p>
+		</div>
+	</footer>
+
+	<script
+		src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+	<!-- Display admin email from URL if present -->
+	<script>
+		const params = new URLSearchParams(window.location.search);
+		const email = params.get("email");
+
+		if (email) {
+			document.getElementById("adminEmail").textContent = "Admin: " + email;
+		} else {
+			// Hide admin email link if no email present
+			document.getElementById("adminEmail").textContent = "";
+		}
+	</script>
+</body>
+</html>
